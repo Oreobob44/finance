@@ -1,0 +1,15 @@
+click
+pandas
+yfinance
+numpy
+requests
+beautifulsoup4
+matplotlib
+jinja2
+reportlab
+python-dotenv
+pydantic
+tenacity
+scikit-learn
+weasyprint
+lxml
